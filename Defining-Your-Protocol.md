@@ -28,6 +28,8 @@ public final class Example {
             clientboundRegistry -> { }
     );
 
+    private Example() { } // This will prevent anyone from constructing this class
+
 }
 ```
 
