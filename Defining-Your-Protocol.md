@@ -1,5 +1,3 @@
-## Defining Your Protocol
-
 The most important class for Networking is `MessageProtocol` which allows you to declare important information such as the channel across which messages will be sent, the protocol's version, and registration of packets. This class is generically typed which requires both a serverbound and clientbound message listener type, but for this example we'll use the standard, empty listener types. Because Networking is intended to work between two platform libraries, our project structure should look something like this:
 
 ```
